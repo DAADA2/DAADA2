@@ -1,16 +1,28 @@
-## Hi there 👋
+ Hi there 👋
 
-<!--
-**DAADA2/DAADA2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Abdikadir Abdullahi Farah
 
-Here are some ideas to get you started:
+💻 I am Frontend Developer | Web Enthusiast | AI Explorer  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🔭 I’m currently working on:
+- Building modern, responsive websites  
+- Practicing frontend development projects  
+
+ 🌱 I’m currently learning:
+- Html, CSS & JavaScript  
+- React and Python integration for web apps  
+
+ 👯 I’m looking to collaborate on:
+- Open-source frontend projects  
+- AI-powered web tools  
+
+💬 Ask me about:
+- Frontend development  
+- Building websites without frameworks  
+
+ 📫 How to reach me:
+- Email: daadirabdullahi492gmail.com**  
+ 
+
+ ⚡ Fun fact:
+I love learning new technologies every day and enjoy solving problems with code.  
